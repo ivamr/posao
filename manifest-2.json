@@ -1,0 +1,13 @@
+{
+  "name": "Provjera cijena",
+  "short_name": "Cijene",
+  "start_url": "index-7.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e0e10",
+  "theme_color": "#0e0e10",
+  "icons": [
+    { "src": "https://ivamr.github.io/posao/duocom.png", "sizes": "any", "type": "image/png", "purpose": "any" }
+  ]
+}
